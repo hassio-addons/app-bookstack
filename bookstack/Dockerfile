@@ -12,27 +12,27 @@ RUN \
     apk add --no-cache \
         mariadb-client=11.8.10-r0 \
         nginx=1.30.9-r0 \
-        php85-curl=8.5.13-r0 \
-        php85-dom=8.5.13-r0 \
-        php85-fileinfo=8.5.13-r0 \
-        php85-fpm=8.5.13-r0 \
-        php85-gd=8.5.13-r0 \
-        php85-iconv=8.5.13-r0 \
-        php85-ldap=8.5.13-r0 \
-        php85-mbstring=8.5.13-r0 \
-        php85-mysqlnd=8.5.13-r0 \
-        php85-openssl=8.5.13-r0 \
-        php85-pdo_mysql=8.5.13-r0 \
-        php85-session=8.5.13-r0 \
-        php85-simplexml=8.5.13-r0 \
-        php85-tokenizer=8.5.13-r0 \
-        php85-xml=8.5.13-r0 \
-        php85-xmlwriter=8.5.13-r0 \
-        php85-zip=8.5.13-r0 \
-        php85=8.5.13-r0 \
+        php85-curl=8.5.14-r0 \
+        php85-dom=8.5.14-r0 \
+        php85-fileinfo=8.5.14-r0 \
+        php85-fpm=8.5.14-r0 \
+        php85-gd=8.5.14-r0 \
+        php85-iconv=8.5.14-r0 \
+        php85-ldap=8.5.14-r0 \
+        php85-mbstring=8.5.14-r0 \
+        php85-mysqlnd=8.5.14-r0 \
+        php85-openssl=8.5.14-r0 \
+        php85-pdo_mysql=8.5.14-r0 \
+        php85-session=8.5.14-r0 \
+        php85-simplexml=8.5.14-r0 \
+        php85-tokenizer=8.5.14-r0 \
+        php85-xml=8.5.14-r0 \
+        php85-xmlwriter=8.5.14-r0 \
+        php85-zip=8.5.14-r0 \
+        php85=8.5.14-r0 \
     \
     && apk add --no-cache --virtual .build-dependencies \
-       composer=2.10.3-r0 \
+       composer=2.11.4-r0 \
     \
     && curl -J -L -o /tmp/bookstack.tar.gz \
         "https://github.com/BookStackApp/BookStack/archive/${BOOKSTACK_VERSION}.tar.gz" \
