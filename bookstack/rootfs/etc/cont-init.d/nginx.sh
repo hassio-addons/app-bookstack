@@ -18,3 +18,8 @@ bashio::var.json \
         -template /etc/nginx/templates/direct.gtpl \
         -out /etc/nginx/servers/direct.conf
 
+# NGINX doesn't start if it has to listen on IPv6 while the kernel lacks it
+if ! bashio::fs.file_exists '/proc/net/if_inet6'; then
+    find /etc/nginx/servers -type f -name '*.conf' \
+        -exec sed -i '/listen \[::\]/d' {} +
+fi
