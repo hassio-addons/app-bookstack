@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # ==============================================================================
 # Home Assistant Community App: Bookstack
-# This file configures nginx
+# This file configures NGINX
 # ==============================================================================
 
 if bashio::var.is_empty "$(bashio::app.port 80)"; then
