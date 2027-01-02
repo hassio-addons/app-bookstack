@@ -36,11 +36,11 @@ done
 APP_KEY=$(cat /data/bookstack/appkey.txt)
 
 if bashio::config.true "show_appkey"; then
-   bashio::log.info "Your app key is currently set to:"
-   bashio::log.info "${APP_KEY}"
+    bashio::log.info "Your app key is currently set to:"
+    bashio::log.info "${APP_KEY}"
 fi
 
-if bashio::config.has_value 'remote_mysql_host';then
+if bashio::config.has_value 'remote_mysql_host'; then
     DB_HOST=$(bashio::config "remote_mysql_host")
     DB_DATABASE=$(bashio::config "remote_mysql_database")
     DB_USERNAME=$(bashio::config "remote_mysql_username")
@@ -55,7 +55,7 @@ else
 fi
 
 if bashio::config.equals 'log_level' 'debug' \
-    || bashio::config.equals 'log_level' 'trace' ;then
+    || bashio::config.equals 'log_level' 'trace'; then
     export APP_DEBUG=true
 fi
 
